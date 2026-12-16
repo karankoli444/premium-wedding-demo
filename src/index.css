@@ -1,0 +1,28 @@
+
+@import "tailwindcss";
+
+/* Premium Wedding Theme */
+
+:root {
+  --color-bg: #FFF9F0;
+  --color-secondary: #F3E9D8;
+  --color-gold: #C5A05A;
+  --color-heading: #33291F;
+  --color-text: #6B6258;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Georgia", serif;
+}
+
+::selection {
+  background-color: var(--color-gold);
+  color: white;
+}
